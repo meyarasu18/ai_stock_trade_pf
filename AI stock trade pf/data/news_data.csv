@@ -1,0 +1,21 @@
+news_id,date,stock_symbol,headline,sentiment
+1,2024-01-01,TCS,"TCS reports strong quarterly earnings",Positive
+2,2024-01-02,INFY,"Infosys wins major international contract",Positive
+3,2024-01-03,HDFCBANK,"Bank reports stable growth in deposits",Positive
+4,2024-01-04,RELIANCE,"Reliance expands renewable energy investments",Positive
+5,2024-01-05,SBIN,"SBI announces new digital banking services",Positive
+6,2024-01-06,TATASTEEL,"Steel prices decline amid weak demand",Negative
+7,2024-01-07,WIPRO,"Wipro faces slowdown in client spending",Negative
+8,2024-01-08,ICICIBANK,"ICICI Bank posts strong loan growth",Positive
+9,2024-01-09,BHARTIARTL,"Telecom sector sees increased competition",Neutral
+10,2024-01-10,HCLTECH,"HCL launches AI-powered enterprise solutions",Positive
+11,2024-01-11,LT,"Infrastructure projects receive government support",Positive
+12,2024-01-12,AXISBANK,"Axis Bank reports higher operating costs",Negative
+13,2024-01-13,ADANIPORTS,"Port operations show record cargo volumes",Positive
+14,2024-01-14,ITC,"ITC expands FMCG product portfolio",Positive
+15,2024-01-15,MARUTI,"Automobile sales increase during festive season",Positive
+16,2024-01-16,BAJFINANCE,"Consumer loan defaults rise slightly",Negative
+17,2024-01-17,ULTRACEMCO,"Cement demand remains stable",Neutral
+18,2024-01-18,ASIANPAINT,"Raw material costs decrease",Positive
+19,2024-01-19,NESTLEIND,"Food sector experiences moderate growth",Neutral
+20,2024-01-20,TECHM,"Tech Mahindra secures cloud transformation deal",Positive
